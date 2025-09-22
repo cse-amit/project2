@@ -16,6 +16,8 @@ public class LoginPage {
 	driver.findElement(By.name("password")).sendKeys("Password123");
 	driver.findElement(By.id("submit")).click();
 	
+	System.out.println("hello github");
+	
 	 
  }
 
